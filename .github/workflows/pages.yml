@@ -25,8 +25,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Only the site itself is published. The source rulebooks in
-      # "Reference Rules/" stay out of the public site.
+      # Only the site itself is published (not README, workflow files or the
+      # game template). The source rulebooks are gitignored and never in the repo.
       - name: Collect site files
         run: |
           mkdir _site
