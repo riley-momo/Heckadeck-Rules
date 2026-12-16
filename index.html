@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heckadeck Rules</title>
+  <script>
+    // Apply the saved (or system) theme before the page paints.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <script src="js/deck.js"></script>
+
+  <!-- Games: one file each. Add new ones here. -->
+  <script src="games/animal-poker.js"></script>
+  <script src="games/arboretum.js"></script>
+  <script src="games/coloretto.js"></script>
+  <script src="games/david-and-goliath.js"></script>
+  <script src="games/for-northwood.js"></script>
+  <script src="games/gang-of-four.js"></script>
+  <script src="games/green-fivura.js"></script>
+  <script src="games/linko.js"></script>
+  <script src="games/lost-cities.js"></script>
+  <script src="games/nana.js"></script>
+  <script src="games/no-loose-ends.js"></script>
+  <script src="games/odin.js"></script>
+  <script src="games/parade.js"></script>
+  <script src="games/pinatas.js"></script>
+  <script src="games/regicide.js"></script>
+  <script src="games/rook.js"></script>
+  <script src="games/schadenfreude.js"></script>
+  <script src="games/skull-king.js"></script>
+  <script src="games/spicy.js"></script>
+  <script src="games/surfosaurus-max.js"></script>
+  <script src="games/thirteen-leaves.js"></script>
+  <script src="games/tichu.js"></script>
+  <script src="games/vivo.js"></script>
+  <script src="games/wizard.js"></script>
+  <script src="games/woo.js"></script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
